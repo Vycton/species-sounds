@@ -1,6 +1,6 @@
 # Species sounds
 
-Short, cleaned recordings of the different sounds of 442 animal species that can be heard in the Netherlands (birds, grasshoppers and crickets, frogs and toads, bats and other mammals): 837 sounds, 3,378 clips. Made for [Anki Naturalist](https://github.com/Vycton/anki-naturalist), whose sound cards download from here.
+Short, cleaned recordings of the different sounds of 442 animal species that can be heard in the Netherlands (birds, grasshoppers and crickets, frogs and toads, bats and other mammals): 836 sounds, 3,377 clips. Made for [Anki Naturalist](https://github.com/Vycton/anki-naturalist), whose sound cards download from here.
 
 - `audio/`: the clips (mp3, a few seconds each)
 - `spectrograms/`: a spectrogram of each clip, with the same file name
