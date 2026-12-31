@@ -29,4 +29,8 @@ The bats' hunting calls with a picture (`"calls"` in `sounds.json`) were chosen 
 
 Some older clips of these bats are still in the folders, but no longer in `sounds.json`.
 
+## Made with AI
+
+The recordings are real and made by the credited recordists. The rest was made with AI: Claude (Anthropic) wrote the software that cut, filtered and grouped them, named the sounds from their spectrograms (not by listening), and wrote this text. BirdNET, Perch and BatDetect2, which are AI models too, checked the species.
+
 If a recording is yours and you want it changed or removed, please open an issue.
